@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>分区功率训练窗 · 可追溯预测</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>分区功率训练窗</h1>
+      <div class="sub">1 分钟 + 5 分钟电表 · 同一屋顶 · 点任意预测追溯真实时间</div>
+    </div>
+    <div class="spacer"></div>
+    <div class="stamp" id="stamp"></div>
+  </header>
+
+  <main>
+    <div id="error" class="card hidden">
+      <h2>加载失败</h2>
+      <p class="errtxt" id="error-text"></p>
+      <p class="caption">先运行 <code>node src/cli/build-window.js</code> 生成 <code>data/window.json</code>，再刷新本页。</p>
+    </div>
+
+    <div id="app" class="hidden">
+      <!-- Summary -->
+      <section class="card">
+        <h2>验收与概览</h2>
+        <div class="grid-3">
+          <div>
+            <div class="caption">留出段预测电量 vs 集中训练参考值</div>
+            <div class="big-number" id="deviation-number">–</div>
+            <div class="caption">
+              偏差 <span class="mono" id="deviation-kwh">–</span> kWh
+              &nbsp;·&nbsp; 阈值 &lt; <span class="mono">0.01</span> kWh
+              <span class="badge" id="deviation-badge">–</span>
+            </div>
+          </div>
+          <div>
+            <div class="caption">两种采样对齐（每 5 分钟分区能量差）</div>
+            <div class="big-number mono" id="align-number">–</div>
+            <div class="caption">1 分钟 vs 5 分钟，单分区最大 |ΔE|；无重采样、无插值</div>
+          </div>
+          <div>
+            <div class="caption">分区 / 训练 / 留出</div>
+            <div class="big-number mono" id="partition-number">–</div>
+            <div class="caption" id="partition-caption">–</div>
+          </div>
+        </div>
+        <dl class="kv" id="summary-kv" style="margin-top:16px"></dl>
+      </section>
+
+      <!-- Timeline -->
+      <section class="card">
+        <h2>窗口分段（真实绝对时间）</h2>
+        <div class="timeline-wrap">
+          <div class="timeline" id="timeline">
+            <div class="tl-scale" id="tl-scale"></div>
+          </div>
+        </div>
+        <div class="caption" id="timeline-caption"></div>
+        <div id="timeline-legend" class="caption" style="margin-top:6px"></div>
+      </section>
+
+      <!-- Predictions + detail -->
+      <div class="grid-2" style="align-items:start">
+        <section class="card">
+          <h2>留出段预测（点击追溯）</h2>
+          <table class="pred" id="pred-table">
+            <thead>
+              <tr>
+                <th data-sort="start">覆盖时段（本地）</th>
+                <th data-sort="durationMin" class="num">时长</th>
+                <th data-sort="predictedEnergyKwh" class="num">预测 kWh</th>
+                <th data-sort="actualEnergyKwh" class="num">实际 kWh</th>
+              </tr>
+            </thead>
+            <tbody id="pred-body"></tbody>
+          </table>
+        </section>
+
+        <section class="card" id="detail-card">
+          <h2>追溯详情</h2>
+          <div id="detail-empty" class="caption">点击左侧任意一条预测，或用时间轴选中一个留出分区。</div>
+          <div id="detail-body" class="hidden"></div>
+        </section>
+      </div>
+
+      <!-- Tail -->
+      <section class="card" id="tail-card">
+        <h2>收尾不足 5 分钟的分区（单独列出，未并入前段）</h2>
+        <div id="tail-body"></div>
+      </section>
+    </div>
+
+    <footer class="foot">
+      数据与代码全部本地；1 分钟与 5 分钟电表是同一屋顶负荷曲线的精确积分。
+    </footer>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

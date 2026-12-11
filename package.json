@@ -1,0 +1,19 @@
+{
+  "name": "partitioned-power-window",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Partitioned power training windows over mixed 1-minute and 5-minute smart-meter series, with traceable forecasts and a 4-core performance budget.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "gen-data": "node src/cli/gen-data.js",
+    "build": "node src/cli/build-window.js",
+    "bench": "node src/cli/bench.js",
+    "verify": "node src/cli/verify.js",
+    "serve": "node src/server/server.js",
+    "start": "node src/cli/build-window.js && node src/server/server.js",
+    "test": "node --test 'test/*.test.js'"
+  }
+}

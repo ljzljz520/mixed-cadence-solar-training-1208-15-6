@@ -1,0 +1,15 @@
+{
+  "roofId": "roof-01",
+  "seed": 3001448421,
+  "originUtc": "2026-03-02T00:00:00.000Z",
+  "endUtc": "2026-03-03T00:07:00.000Z",
+  "totalMinutes": 1447,
+  "displayOffsetMinutes": 480,
+  "minuteRows": 1447,
+  "fiveMinuteRows": 290,
+  "partialTailMinutes": 2,
+  "files": {
+    "minute": "roof-01.minute.csv",
+    "fiveMinute": "roof-01.five-minute.csv"
+  }
+}
