@@ -8,6 +8,7 @@
 import { parentPort } from "node:worker_threads";
 import { parseFileRange } from "./meter.js";
 import { shardGradient } from "./model.js";
+import { allocateShard } from "./allocate.js";
 
 parentPort.on("message", (msg) => {
   try {
@@ -22,6 +23,9 @@ parentPort.on("message", (msg) => {
       const { x, y, n, dim, weights, rowStart, rowEnd } = msg.payload;
       const grad = shardGradient({ x, y, n, dim }, weights, rowStart, rowEnd);
       parentPort.postMessage({ ok: true, result: grad });
+    } else if (msg.type === "alloc") {
+      const result = allocateShard(msg.payload.jobs);
+      parentPort.postMessage({ ok: true, result });
     } else {
       parentPort.postMessage({ ok: false, error: `unknown task type: ${msg.type}` });
     }

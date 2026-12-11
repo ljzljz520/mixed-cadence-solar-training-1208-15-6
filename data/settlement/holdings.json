@@ -1,0 +1,1402 @@
+{
+  "roof-01": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-02": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-03": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-04": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-05": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-06": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-07": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-08": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-09": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ],
+  "roof-10": [
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P11",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 833,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770069600000
+    },
+    {
+      "partnerId": "P01",
+      "basisPoints": 837,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P02",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P03",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P04",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P05",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P06",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P07",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P08",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P09",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P10",
+      "basisPoints": 833,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    },
+    {
+      "partnerId": "P12",
+      "basisPoints": 1666,
+      "effectiveFromMs": 1770069600000,
+      "effectiveToMs": 1770076920000
+    }
+  ]
+}

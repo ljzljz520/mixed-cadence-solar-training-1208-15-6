@@ -9,9 +9,13 @@
   },
   "scripts": {
     "gen-data": "node src/cli/gen-data.js",
+    "gen-settlement": "node src/data/gen-settlement.js",
     "build": "node src/cli/build-window.js",
     "bench": "node src/cli/bench.js",
+    "bench-settlement": "node src/cli/bench-settlement.js",
     "verify": "node src/cli/verify.js",
+    "verify-settlement": "node src/cli/verify-settlement.js",
+    "settle": "node src/cli/settle.js",
     "serve": "node src/server/server.js",
     "start": "node src/cli/build-window.js && node src/server/server.js",
     "test": "node --test 'test/*.test.js'"

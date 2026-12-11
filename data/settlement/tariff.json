@@ -1,0 +1,10 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "effectiveFromMs": 1769904000000,
+      "effectiveToMs": 1770076920000,
+      "yuanPerKwh": 0.4
+    }
+  ]
+}

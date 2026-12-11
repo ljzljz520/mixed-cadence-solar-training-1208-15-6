@@ -1,0 +1,192 @@
+{
+  "roof-01": [
+    {
+      "recordId": "roof-01-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-01-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.012515208416218625,
+      "powerKw": 0.7509125049731175
+    },
+    {
+      "recordId": "roof-01-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.05398818632165745
+    }
+  ],
+  "roof-02": [
+    {
+      "recordId": "roof-02-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-02-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.011934063362753128,
+      "powerKw": 0.7160438017651877
+    },
+    {
+      "recordId": "roof-02-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.05156004240275091
+    }
+  ],
+  "roof-03": [
+    {
+      "recordId": "roof-03-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-03-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.01358020681395884,
+      "powerKw": 0.8148124088375304
+    },
+    {
+      "recordId": "roof-03-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.058094272464565576
+    }
+  ],
+  "roof-04": [
+    {
+      "recordId": "roof-04-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-04-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.00792220750464934,
+      "powerKw": 0.47533245027896043
+    },
+    {
+      "recordId": "roof-04-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.09282268231618357
+    }
+  ],
+  "roof-05": [
+    {
+      "recordId": "roof-05-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-05-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.008279484807824238,
+      "powerKw": 0.49676908846945433
+    },
+    {
+      "recordId": "roof-05-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.055912618919663995
+    }
+  ],
+  "roof-06": [
+    {
+      "recordId": "roof-06-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-06-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.012261633538897154,
+      "powerKw": 0.7356980123338293
+    },
+    {
+      "recordId": "roof-06-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.0397847934744014
+    }
+  ],
+  "roof-07": [
+    {
+      "recordId": "roof-07-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-07-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.011468932171123254,
+      "powerKw": 0.6881359302673952
+    },
+    {
+      "recordId": "roof-07-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.055371328772743145
+    }
+  ],
+  "roof-08": [
+    {
+      "recordId": "roof-08-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-08-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.01118567988747217,
+      "powerKw": 0.6711407932483302
+    },
+    {
+      "recordId": "roof-08-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.04009757413826119
+    }
+  ],
+  "roof-09": [
+    {
+      "recordId": "roof-09-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-09-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.00873379427133174,
+      "powerKw": 0.5240276562799043
+    },
+    {
+      "recordId": "roof-09-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.022838979578775516
+    }
+  ],
+  "roof-10": [
+    {
+      "recordId": "roof-10-corr-1",
+      "source": "correction",
+      "supersedesRecordId": "roof-10-m-3",
+      "startMs": 1769904180000,
+      "endMs": 1769904240000,
+      "energyKwh": 0.012715656446726138,
+      "powerKw": 0.7629393868035683
+    },
+    {
+      "recordId": "roof-10-vr-1",
+      "source": "virtual-resample",
+      "derivedFrom": "meter-minute",
+      "startMs": 1769905800000,
+      "endMs": 1769906100000,
+      "energyKwh": 0.040536397256593415
+    }
+  ]
+}

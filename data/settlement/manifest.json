@@ -1,0 +1,54 @@
+{
+  "roofCount": 10,
+  "partnersPerRoof": 12,
+  "accountCount": 120,
+  "windowStartMs": 1769904000000,
+  "windowEndMs": 1770076920000,
+  "cutoffMs": 1770062400000,
+  "tailEndMs": 1770076920000,
+  "transferAtMs": 1770069600000,
+  "totalMinutes": 2882,
+  "partialTailMinutes": 2,
+  "files": {
+    "roof-01": {
+      "minute": "roof-01.minute.csv",
+      "fiveMinute": "roof-01.five-minute.csv"
+    },
+    "roof-02": {
+      "minute": "roof-02.minute.csv",
+      "fiveMinute": "roof-02.five-minute.csv"
+    },
+    "roof-03": {
+      "minute": "roof-03.minute.csv",
+      "fiveMinute": "roof-03.five-minute.csv"
+    },
+    "roof-04": {
+      "minute": "roof-04.minute.csv",
+      "fiveMinute": "roof-04.five-minute.csv"
+    },
+    "roof-05": {
+      "minute": "roof-05.minute.csv",
+      "fiveMinute": "roof-05.five-minute.csv"
+    },
+    "roof-06": {
+      "minute": "roof-06.minute.csv",
+      "fiveMinute": "roof-06.five-minute.csv"
+    },
+    "roof-07": {
+      "minute": "roof-07.minute.csv",
+      "fiveMinute": "roof-07.five-minute.csv"
+    },
+    "roof-08": {
+      "minute": "roof-08.minute.csv",
+      "fiveMinute": "roof-08.five-minute.csv"
+    },
+    "roof-09": {
+      "minute": "roof-09.minute.csv",
+      "fiveMinute": "roof-09.five-minute.csv"
+    },
+    "roof-10": {
+      "minute": "roof-10.minute.csv",
+      "fiveMinute": "roof-10.five-minute.csv"
+    }
+  }
+}

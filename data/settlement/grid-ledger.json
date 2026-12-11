@@ -1,0 +1,4019 @@
+{
+  "windowStartMs": 1769904000000,
+  "windowEndMs": 1770076920000,
+  "bucketMs": 3600000,
+  "hourlyByRoof": {
+    "roof-01": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.7447690099700444,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 1.0292193031018118,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.21749448402725188,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.33837915355613535,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.7010665642078662,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 0.7480980111686729,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 1.0431852545844191,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.5786650936492894,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.7766809223048143,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.5765365119034729,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.393247244936212,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.742672480201367,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.6168523956518024,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 2.0597505678321535,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.9850312508194767,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.7619708222868757,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.6620795977576406,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 1.8886120720593653,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 2.0593900246173096,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.9090886551568964,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.56218271286379,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 0.6739167279763044,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 0.4698284330714632,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.47889761894539656,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.5607306557125182,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.626909534817823,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.5288259550475694,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.8997716088165765,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.5955843452981131,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 0.7459584650996417,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.41210909740745,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.6020773192491733,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.4237992774764785,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.184030456453332,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.3582359931821057,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.4521600277303848,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.7277521771876372,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 2.224729980753389,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 2.2746569057207675,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.8155316753564408,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.7773468264699457,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 1.8373185257986933,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 1.770610434656847,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.570262781060537,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.408448748046205,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.321060514492565,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 1.4025659414449927,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 1.2741216785461538,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.031520884152643563,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-02": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.6385732990712936,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 0.45638115946611374,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.8259441432283625,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.8131219490178448,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.3033527679485271,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 0.5328448616549691,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 0.9380526637044008,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.3190024943034575,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.905747143304798,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.6643409597612369,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.6198844524098377,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.40106363458603,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.4082055920847372,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 1.8306453239499023,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.5846598810646972,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.7487485522229846,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.6876437451925939,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 1.8853818918227738,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 1.7072322477053825,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.8507946127385748,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.7420023704796341,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 0.912846720615187,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 0.5959380440868245,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.901465796257458,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.827351475139784,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.520489538946707,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.6105717651604978,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.38632253717447174,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.46224121929716944,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 0.8666972941122937,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.4701261829913108,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.7087183851811587,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.721395857307093,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.3976005672235952,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.5423818835446759,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.6427043421318586,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.7306808415215307,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 1.8145235018609984,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 2.1719449846311716,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.8962227867858523,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.8102431344572982,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 1.793443925542902,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 1.9109050707030373,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.9724005176481136,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.4969726027235704,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.3844259202579912,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 1.2036483282464365,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.8171504004056742,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.024835356046375726,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-03": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.6861184720027356,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 1.141416463235715,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.6600206507305574,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.6790819604635963,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.5162720871326717,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 0.615349168312444,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 0.9897333337306419,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.4755139277378684,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.6565007154703626,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.8311176933793225,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.687587333483802,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.7349580912016698,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.5078888858251414,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 1.5219369079728138,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.297119469583037,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.796748977517173,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.9198662211054849,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 1.761819539620077,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 1.5818866788529482,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.976274989446054,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.4204415196295976,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 1.289351665271201,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 1.1460182765069744,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.9024093005761501,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.8047362427202098,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.7948609600680381,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.7778713935519656,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.6287560895052792,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.7278476861687826,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 0.6951652334615904,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 0.9046352123431504,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.1409545124627454,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.2053419698473897,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.622459766991328,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.3260460603380755,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.4312360358927414,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.7985113822722756,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 2.0957549819874175,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 2.279183353185594,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.9100298064108627,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.747368984185245,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 2.558909878929235,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 2.138624740362693,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.92277743220747,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.4769820391286168,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.3496001562015894,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 1.1692261057695534,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 1.0274884514848401,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.021613652668753057,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-04": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.8383191123983682,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 1.077168411237021,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.6310531289462199,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.6793365734601361,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.5698015937038425,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 0.7911334191048732,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 1.036007835623896,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.2242366808496383,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.4512082323170594,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 0.9586607091040321,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.1711778131921107,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.7250016939294606,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.6595154829777292,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 1.7127581883767218,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.5404018800245347,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.7995024248877247,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.8282608554787803,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 1.6146481710398544,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 1.740713145832569,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.4915040744447512,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.5990046450079791,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 1.0008158236645914,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 1.010954462798384,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.7607538489149316,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.5461659760673384,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.6655416174600264,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.8237549246279227,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.7942380895073651,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.7246536270955716,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 1.038518307963552,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.3656055503021722,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.6508382855926385,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 2.158861649537606,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.8475789885484966,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.4206490467057178,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.279204367195623,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.5379488146548739,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 1.5266208127608598,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 1.5590108609523932,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.7393552387381321,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.7678089131647186,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 1.8267002654349722,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 2.2552800269922884,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.8679483314636096,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.252453887635595,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.1844539863747345,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 0.9501409424363761,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.5309077830253652,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.0083804998878598,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-05": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.4868745022447302,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 0.3605808239169907,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.6748801549855505,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 1.074255144718813,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.9183135603556133,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 1.0935221459131323,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 1.5404896893896118,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.6422223624443892,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.5113893448206586,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.3711822468889683,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.4996721616377446,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.3339476521671172,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.7690457699119404,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 1.4301191361556365,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.578454789115236,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.547114217974417,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.6892526946871778,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 1.8771503453552418,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 1.9869783563321257,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 2.133758743852509,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.538479624949078,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 0.9204212241307652,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 0.7408612545506541,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.4816576436853676,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.07614230012615776,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.29066406930153416,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.5546299185345938,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.45063016170377534,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.33247103670656525,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 0.6834529011206089,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.0734848788553866,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.562837321919858,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.713027588695169,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.4332416796943528,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.5251684917749073,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.7670962938856012,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.5644184771835739,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 1.376628499895309,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 1.3143563411123445,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.6918499796983637,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.7594453261764182,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 1.9856379572778944,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 2.0708166886277746,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.7120578981090242,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.517305331835561,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.1919124400703272,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 0.8714933235332799,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.48644574209934877,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.004977990395402124,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-06": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.5989161077204432,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 0.6815027317784889,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.5822215891219155,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.8420939807657222,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 1.0046962875496037,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 1.0227276929036442,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 1.373650919963155,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.6849219275730445,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.9317790580638643,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.6088131764110467,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.7232659572752698,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 2.004361701984559,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 2.1345775456484044,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 2.262901415870721,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 2.0907555318358546,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.5441240843800135,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.9391456928869397,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 2.1338137467924523,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 2.339736579593313,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.7180531908636463,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.7196497175069838,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 1.1360429670962424,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 0.4011250160807699,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.12692198586148454,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.6170601937195926,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.34739968399660964,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.45891817268553825,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.3428158537534196,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.6027782984749611,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 1.179762994990337,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.544441121014271,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.3930783371344686,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.6898213250931549,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.6864427439769614,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.2225889339895382,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.5031966837151813,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.5358785153856818,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 1.6633492805379952,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 1.262277410865751,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.5432093088350416,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.5856222431868134,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 2.0345222700169106,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 1.9676775738257601,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 2.138471819388311,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.8244897382840437,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.3744999610825668,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 0.5157387110705425,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.5085174848637883,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.028500873909014665,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-07": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.6918393234132569,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 0.633550795033594,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.7685181803857547,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.7237089872479343,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.764706128535009,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 0.9477835532958052,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 1.226060906512019,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.4356168986044038,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.5870187161756688,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.405527541096994,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.622479953005869,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.5461843598824132,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.6928978866165159,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 2.12560292709397,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.988065440083332,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.7822913058105867,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.4927575404303384,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 1.9133616929659665,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 2.149763249193709,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.947701309209286,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.721711097451084,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 1.5149697181315507,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 1.3330425977700806,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.7927202812620804,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.7486386016443628,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.37698053873720044,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.3726239224059879,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.87492889104985,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 1.1577180902383262,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 1.3431065277788352,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.3454176906826656,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.2820559278586774,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.21248920051498,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.4282462734720605,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.4566124667401756,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.4193973840579286,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.4216214043766626,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 2.082348594334678,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 2.3131474267365197,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.9430160361842215,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.9908147300839778,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 2.066048376187692,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 2.0633004253957385,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 2.0686706812028715,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.880359192494268,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.6275802582031016,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 0.95936773516634,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.5753054845529524,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.014040311679549923,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-08": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.5943349701159838,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 0.4679300239437888,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.46377058356178524,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.3215009157058636,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.37580020982890966,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 0.7509352792219895,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 1.0748739671147738,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.4400063195174981,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.127579910316708,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.4084635292007825,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.671677840632123,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.8198226889912978,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.86244536865132,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 1.877225959780061,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.603138500472084,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.6619618923588972,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.8074187836976778,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 2.1486906667460963,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 2.319748434517408,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.6806878913996721,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.5799928558087009,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 1.2877911367563295,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 0.47809276686959057,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.30613750776944526,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.40682492744194376,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.2768472881567871,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.07374012264985211,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.30905423409228805,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.5056800118705076,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 1.2227698987012194,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.265335402397185,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.3382145457975914,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.3763896633486634,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.4083021713666355,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.3816262066792977,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.2857929942740889,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.4228612824764129,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 1.8969443313814383,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 1.952870983336293,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.373858822731957,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.4773795208910445,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 1.8535158386664121,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 1.8046360239220633,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.82876412575195,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.1239927374319547,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 0.9061857234360238,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 1.2185418870717437,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.8275976315637361,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.01809534787869331,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-09": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.371112654055453,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 0.7944486594455806,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 0.7034547759597946,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.6446786341777926,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 1.070018054760122,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 1.093843171090634,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 1.608515287690871,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.8218809391882482,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.6950710279690553,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.5024453154613828,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.566803790748008,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.6945267974969576,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.5055233419976843,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 1.3482068804939542,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 1.4507509866319932,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 1.6102283582198134,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 1.2907249505308283,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 1.8221048741738703,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 1.9657945742674034,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 1.699501334945397,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.2093765950691688,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 0.8491921872845273,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 0.9573212948694835,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 1.4068919638746071,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 1.2161036883817387,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.7476284871091349,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.33548819099565635,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.27799633044786476,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.48340413326823023,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 0.6699748425254762,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 0.9617094925780174,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.0732608582333123,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 0.9391770681686384,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 0.8224591774398131,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.7141409566268362,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.6620041510889543,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.4274456427856133,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 2.0883772503514644,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 2.0746114696704128,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 2.120812837016859,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.8652382356222377,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 2.0600490112745287,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 2.0146707798844576,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.843241756306856,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.4295040635922045,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.0891091275495686,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 1.1292691069131637,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.8297317381339171,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.023834366025658797,
+        "sources": [
+          "observed"
+        ]
+      }
+    ],
+    "roof-10": [
+      {
+        "startMs": 1769904000000,
+        "endMs": 1769907600000,
+        "energyKwh": 0.6882495898414233,
+        "sources": [
+          "observed",
+          "correction"
+        ]
+      },
+      {
+        "startMs": 1769907600000,
+        "endMs": 1769911200000,
+        "energyKwh": 1.105182218838238,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769911200000,
+        "endMs": 1769914800000,
+        "energyKwh": 1.0692394276220623,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769914800000,
+        "endMs": 1769918400000,
+        "energyKwh": 0.6979178225930156,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769918400000,
+        "endMs": 1769922000000,
+        "energyKwh": 0.8593698834565808,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769922000000,
+        "endMs": 1769925600000,
+        "energyKwh": 0.7771150207345101,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769925600000,
+        "endMs": 1769929200000,
+        "energyKwh": 0.8698395804569632,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769929200000,
+        "endMs": 1769932800000,
+        "energyKwh": 1.3226048320198742,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769932800000,
+        "endMs": 1769936400000,
+        "energyKwh": 1.3501465092250151,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769936400000,
+        "endMs": 1769940000000,
+        "energyKwh": 1.5000477013957725,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769940000000,
+        "endMs": 1769943600000,
+        "energyKwh": 1.3124541165086578,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769943600000,
+        "endMs": 1769947200000,
+        "energyKwh": 1.216082777708562,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769947200000,
+        "endMs": 1769950800000,
+        "energyKwh": 1.0598835786159237,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769950800000,
+        "endMs": 1769954400000,
+        "energyKwh": 1.3169820274250927,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769954400000,
+        "endMs": 1769958000000,
+        "energyKwh": 2.05139424434601,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769958000000,
+        "endMs": 1769961600000,
+        "energyKwh": 2.1916579855633525,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769961600000,
+        "endMs": 1769965200000,
+        "energyKwh": 2.455894868664821,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769965200000,
+        "endMs": 1769968800000,
+        "energyKwh": 2.406550412081124,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769968800000,
+        "endMs": 1769972400000,
+        "energyKwh": 2.322011525208264,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769972400000,
+        "endMs": 1769976000000,
+        "energyKwh": 2.1365187639365177,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769976000000,
+        "endMs": 1769979600000,
+        "energyKwh": 1.9803515798294489,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769979600000,
+        "endMs": 1769983200000,
+        "energyKwh": 1.4523944093396888,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769983200000,
+        "endMs": 1769986800000,
+        "energyKwh": 0.6152766051257907,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769986800000,
+        "endMs": 1769990400000,
+        "energyKwh": 0.18720073722064087,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769990400000,
+        "endMs": 1769994000000,
+        "energyKwh": 0.2028323070449414,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769994000000,
+        "endMs": 1769997600000,
+        "energyKwh": 0.41573132282677006,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1769997600000,
+        "endMs": 1770001200000,
+        "energyKwh": 0.8980481457993933,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770001200000,
+        "endMs": 1770004800000,
+        "energyKwh": 0.7934699257644843,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770004800000,
+        "endMs": 1770008400000,
+        "energyKwh": 0.45809796064071745,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770008400000,
+        "endMs": 1770012000000,
+        "energyKwh": 0.5438503797591729,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770012000000,
+        "endMs": 1770015600000,
+        "energyKwh": 1.2517879633813362,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770015600000,
+        "endMs": 1770019200000,
+        "energyKwh": 1.6299376139210084,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770019200000,
+        "endMs": 1770022800000,
+        "energyKwh": 1.4093078929497809,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770022800000,
+        "endMs": 1770026400000,
+        "energyKwh": 1.0932091106321542,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770026400000,
+        "endMs": 1770030000000,
+        "energyKwh": 1.60558042883181,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770030000000,
+        "endMs": 1770033600000,
+        "energyKwh": 1.5059364655531056,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770033600000,
+        "endMs": 1770037200000,
+        "energyKwh": 1.3770612877693866,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770037200000,
+        "endMs": 1770040800000,
+        "energyKwh": 1.2486424957284559,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770040800000,
+        "endMs": 1770044400000,
+        "energyKwh": 1.3249773952309882,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770044400000,
+        "endMs": 1770048000000,
+        "energyKwh": 1.458411175275357,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770048000000,
+        "endMs": 1770051600000,
+        "energyKwh": 1.8462487438929305,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770051600000,
+        "endMs": 1770055200000,
+        "energyKwh": 1.9133222830429832,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770055200000,
+        "endMs": 1770058800000,
+        "energyKwh": 1.5445796885666605,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770058800000,
+        "endMs": 1770062400000,
+        "energyKwh": 1.2784043256655855,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770062400000,
+        "endMs": 1770066000000,
+        "energyKwh": 1.2267266726825379,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770066000000,
+        "endMs": 1770069600000,
+        "energyKwh": 1.0268560821307797,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770069600000,
+        "endMs": 1770073200000,
+        "energyKwh": 0.7426303123951918,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770073200000,
+        "endMs": 1770076800000,
+        "energyKwh": 0.41112954387234113,
+        "sources": [
+          "observed"
+        ]
+      },
+      {
+        "startMs": 1770076800000,
+        "endMs": 1770080400000,
+        "energyKwh": 0.012284669622205757,
+        "sources": [
+          "observed"
+        ]
+      }
+    ]
+  },
+  "roofPayments": [
+    {
+      "roofId": "roof-01",
+      "energyKwh": 63.84373472262781,
+      "yuanPerKwh": 0.38,
+      "paymentCents": 2426
+    },
+    {
+      "roofId": "roof-02",
+      "energyKwh": 63.4578727257192,
+      "yuanPerKwh": 0.39,
+      "paymentCents": 2475
+    },
+    {
+      "roofId": "roof-03",
+      "energyKwh": 65.35141445693347,
+      "yuanPerKwh": 0.4,
+      "paymentCents": 2614
+    },
+    {
+      "roofId": "roof-04",
+      "energyKwh": 62.23455900144102,
+      "yuanPerKwh": 0.41,
+      "paymentCents": 2552
+    },
+    {
+      "roofId": "roof-05",
+      "energyKwh": 60.210816228516606,
+      "yuanPerKwh": 0.42,
+      "paymentCents": 2529
+    },
+    {
+      "roofId": "roof-06",
+      "energyKwh": 65.17685813932381,
+      "yuanPerKwh": 0.43,
+      "paymentCents": 2803
+    },
+    {
+      "roofId": "roof-07",
+      "energyKwh": 67.83171656098685,
+      "yuanPerKwh": 0.4,
+      "paymentCents": 2713
+    },
+    {
+      "roofId": "roof-08",
+      "energyKwh": 58.68584972629455,
+      "yuanPerKwh": 0.4,
+      "paymentCents": 2347
+    },
+    {
+      "roofId": "roof-09",
+      "energyKwh": 62.58165921239323,
+      "yuanPerKwh": 0.4,
+      "paymentCents": 2503
+    },
+    {
+      "roofId": "roof-10",
+      "energyKwh": 60.163430410737426,
+      "yuanPerKwh": 0.4,
+      "paymentCents": 2407
+    }
+  ]
+}
